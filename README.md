@@ -1,77 +1,67 @@
-# ByteSpace New 🚀
+# 🚀 ByteSpace Landing
 
-A responsive implementation of the **ByteSpace New** Figma design, built for the **Jr. Software Engineer (Frontend) assessment**.
+A modern, responsive landing page built to showcase the ByteSpace platform, featuring authentication interfaces, smooth animations, and an intuitive user experience.
 
-## 🔗 Links
+**Live Demo:** [ByteSpace New](https://bytespace-new-landing.vercel.app/)
 
-* 🌐 **Live Demo:** [Vercel](https://bytespace-assessment-asik.vercel.app/)
-* 💻 **Repository:** [GitHub](https://github.com/md-asikuzzaman/bytespace-frontend)
-* 🎨 **Design:** [Figma](https://www.figma.com/design/26TBgRjmpuxudcErJsHUfy/ByteSpace-New-Check-website?node-id=0-1&p=f&t=eQOrqJmq6rMG5b6L-0)
+## Overview
 
-## ✨ Features
+A responsive frontend implementation based on the ByteSpace New Figma design, featuring modern UI sections, authentication pages, interactive elements, and smooth animations for an engaging user experience.
 
-* Responsive landing page
-* Sign In & Sign Up pages
-* Form validation with **Zod + React Hook Form**
-* Smooth micro-interactions with **Framer Motion**
-* Scroll-triggered staggered animations
-* Responsive design for desktop, tablet & mobile
-* SEO metadata
-* Accessible form elements and semantic HTML
-* Optimized images with Next.js
-* Lighthouse tested
+## Key Features
 
-## 🛠️ Tech Stack
+- **Responsive Design** — Optimized layouts for mobile, tablet, and desktop.
+- **Authentication Pages** — Sign In and Sign Up interfaces.
+- **Form Validation** — Integrated Zod and React Hook Form.
+- **Interactive UI** — Smooth animations and transitions using Framer Motion.
+- **SEO Optimization** — Metadata and semantic HTML.
+- **Performance** — Optimized images using Next.js.
+- **Accessibility** — Accessible form elements and semantic markup.
 
-* Next.js
-* TypeScript
-* Tailwind CSS
-* React Hook Form
-* Zod
-* Framer Motion
+## Tech Stack
 
-## 📊 Lighthouse
+| Category | Technologies |
+|---|---|
+| Frontend | Next.js, React, TypeScript |
+| UI & Styling | Tailwind CSS |
+| Form Management | React Hook Form |
+| Validation | Zod |
+| Animations | Framer Motion |
+| Deployment | Vercel |
 
-Performance, Accessibility, Best Practices, and SEO were tested using Lighthouse.
+## Getting Started
 
-![Lighthouse Score](./public/images/docs/lighthouse-score.png)
-
-## 🚀 Run Locally
+**1. Clone the repository**
 
 ```bash
-git clone https://github.com/md-asikuzzaman/bytespace-frontend
-cd bytespace-frontend
+git clone https://github.com/md-asikuzzaman/bytespace-landing.git
+cd bytespace-landing
+```
+
+**2. Install dependencies**
+
+```bash
 pnpm install
+```
+
+**3. Start the development server**
+
+```bash
 pnpm dev
 ```
 
-Open `http://localhost:3000`.
+Open [http://localhost:3000](http://localhost:3000) to view the application.
 
-## 🌿 Git Workflow
+## Available Scripts
 
-The project was developed using a separate feature branch and submitted through a Pull Request.
+| Command | Description |
+|---|---|
+| `pnpm dev` | Start development server |
+| `pnpm build` | Build for production |
+| `pnpm start` | Start production server |
 
-```text
-main
-  └── feature/landing-page
-          └── Pull Request → main
-```
+## Deployment
 
-## 📌 Assessment
+Deployed on **Vercel** for fast and reliable hosting.
 
-**Position:** Jr. Software Engineer (Frontend)
-**Tracking ID:** `42a366e6-6dda-4823-a322-328d81831c23`
-**Deadline:** October 01, 2026
-
-## 👨‍💻 Author
-
-**Md Asikuzzaman**
-
-* GitHub: [@md-asikuzzaman](https://github.com/md-asikuzzaman)
-* Portfolio: [devasik.vercel.app](https://devasik.vercel.app/)
-
----
-
-<p align="center">
-  Built with Next.js, TypeScript, Tailwind CSS & Framer Motion.
-</p>
+**Live Website:** https://bytespace-new-landing.vercel.app
